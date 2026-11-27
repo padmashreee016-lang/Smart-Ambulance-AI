@@ -1,0 +1,42 @@
+{
+  "model_name": "Random Forest",
+  "features": [
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "is_rush_hour",
+    "is_holiday",
+    "weather_group"
+  ],
+  "weather_groups": [
+    "Clear",
+    "Clouds",
+    "Fog",
+    "Rain",
+    "Snow"
+  ],
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "thresholds_vehicles_per_hour": {
+    "low_max": 2275,
+    "medium_max": 4598
+  },
+  "rush_hours": [
+    7,
+    8,
+    9,
+    16,
+    17,
+    18
+  ],
+  "day_of_week": "0 = Monday ... 6 = Sunday",
+  "test_accuracy": 0.888,
+  "test_macro_f1": 0.888,
+  "train_rows": 30423,
+  "test_rows": 10141,
+  "sklearn_version": "1.9.1",
+  "dataset": "Metro Interstate Traffic Volume, UCI ML Repository (id 492), CC BY 4.0"
+}
