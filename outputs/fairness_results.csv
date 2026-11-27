@@ -1,0 +1,4 @@
+Model,Overall acc,Acc Zone A,Acc Zone B,Jams caught A,Jams caught B,False alarm A,False alarm B,Pred High A,Pred High B,Actual High A,Actual High B,Accuracy gap,Demographic parity diff,Equalized odds gap
+Original model,0.717,0.928,0.505,0.875,0.096,0.006,0.0,0.11,0.025,0.12,0.262,0.423,0.085,0.779
++ Zone B data,0.929,0.932,0.927,0.889,0.917,0.006,0.02,0.112,0.255,0.12,0.262,0.005,0.143,0.028
++ Re-weighting (fair),0.927,0.927,0.927,0.889,0.911,0.004,0.023,0.11,0.255,0.12,0.262,0.0,0.145,0.022

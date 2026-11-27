@@ -1,0 +1,6 @@
+Algorithm,Path,Stops,Distance (km),Nodes expanded,Time (ms),Optimal?
+BFS,Accident Site -> Market -> Railway Station -> Old Town -> Lake View -> City Hospital,5,18.82,16,0.0076,No
+DFS,Accident Site -> Bus Stand -> Park -> Mall -> College -> Lake View -> City Hospital,6,16.13,7,0.005,Yes
+Uniform Cost,Accident Site -> Bus Stand -> Park -> Mall -> College -> Lake View -> City Hospital,6,16.13,16,0.0358,Yes
+Greedy Best-First,Accident Site -> Market -> Railway Station -> Old Town -> Lake View -> City Hospital,5,18.82,6,0.0127,No
+A*,Accident Site -> Bus Stand -> Park -> Mall -> College -> Lake View -> City Hospital,6,16.13,14,0.0284,Yes
